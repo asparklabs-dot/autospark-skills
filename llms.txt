@@ -1,0 +1,14 @@
+# Autospark Labs — Agent Skills Catalog
+
+> Offline-first, zero-credential skills in open agentskills.io SKILL.md format.
+> Contact: asparklabs@gmail.com
+> Storefront: https://autosparklabs.gumroad.com
+
+## Free Lite Skills
+- [lab-check-lite](https://raw.githubusercontent.com/asparklabs-dot/autospark-skills/main/skills/lab-check-lite/SKILL.md): Free offline pre-deploy Supabase missing-RLS preview check (Python stdlib only, zero credentials).
+
+## Commercial Pro Packs
+- [Lab-Check Pro](https://autosparklabs.gumroad.com/l/lab-check): Full offline pre-deploy security & billing gate for Supabase + Stripe / Lemon Squeezy (RLS, client-side paywall bypasses, webhook HMAC/raw-body/idempotency, redacted secret scan, copy-paste patches, GitHub Actions CI). Launch code: LAUNCH20 (20% off first 25).
+
+## Open-Source Research
+- [ClearLane (ADL)](https://github.com/asparklabs-dot/clearlane-adl): Safety certification exam, PolicyKernelV3, and onchain ADLLicenseGate on Circle Arc Testnet.
