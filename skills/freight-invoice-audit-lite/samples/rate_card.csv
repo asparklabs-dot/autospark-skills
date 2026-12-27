@@ -1,0 +1,5 @@
+rate_id,charge_code,description,unit,price,min_charge,accessorial_allowed
+FTL-LB,WEIGHT,Freight linehaul per hundredweight,lb,12.50,0,no
+ACCESS-ORIG,ORIGINATION,Origin terminal accessorial,flat,45.00,45.00,yes
+ACCESS-DWELL,DWELL,Detention / dwell charge,flat,75.00,75.00,yes
+FUEL-LB,FUEL,Fuel surcharge per hundredweight,lb,0.85,0,no
