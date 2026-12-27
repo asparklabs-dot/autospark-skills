@@ -3,12 +3,19 @@
 > Offline-first, zero-credential skills in open agentskills.io SKILL.md format.
 > Contact: asparklabs@gmail.com
 > Storefront: https://autosparklabs.gumroad.com
+> Launch Promo Code: LAUNCH20 (20% off first 25 buyers across all Pro packs)
 
 ## Free Lite Skills
 - [lab-check-lite](https://raw.githubusercontent.com/asparklabs-dot/autospark-skills/main/skills/lab-check-lite/SKILL.md): Free offline pre-deploy Supabase missing-RLS preview check (Python stdlib only, zero credentials).
+- [warranty-claim-packet-lite](https://raw.githubusercontent.com/asparklabs-dot/autospark-skills/main/skills/warranty-claim-packet-lite/SKILL.md): Free offline HVAC/plumbing/electrical warranty claim completeness preview (Python stdlib only, zero credentials).
+- [freight-invoice-audit-lite](https://raw.githubusercontent.com/asparklabs-dot/autospark-skills/main/skills/freight-invoice-audit-lite/SKILL.md): Free offline freight invoice vs rate-card preview auditor (Python stdlib only, zero credentials).
+- [inventory-reorder-plan-lite](https://raw.githubusercontent.com/asparklabs-dot/autospark-skills/main/skills/inventory-reorder-plan-lite/SKILL.md): Free offline SKU days-of-cover stockout preview checker (Python stdlib only, zero credentials).
 
 ## Commercial Pro Packs
-- [Lab-Check Pro](https://autosparklabs.gumroad.com/l/lab-check): Full offline pre-deploy security & billing gate for Supabase + Stripe / Lemon Squeezy (RLS, client-side paywall bypasses, webhook HMAC/raw-body/idempotency, redacted secret scan, copy-paste patches, GitHub Actions CI). Launch code: LAUNCH20 (20% off first 25).
+- [Lab-Check Pro ($29 USD)](https://autosparklabs.gumroad.com/l/lab-check): Full offline pre-deploy security & billing gate for Supabase + Stripe / Lemon Squeezy (RLS, client-side paywall bypasses, webhook HMAC/raw-body/idempotency, redacted secret scan, copy-paste patches, GitHub Actions CI).
+- [Warranty Claim Packet Pro ($39 USD)](https://autosparklabs.gumroad.com/l/warranty-claim-packet): Full offline pre-submission warranty claim completeness gate for trades teams (manufacturer rule matrices, decimal-safe math, Excel-safe review.csv, human-readable packet.md).
+- [Freight Invoice Audit Pro ($49 USD)](https://autosparklabs.gumroad.com/l/freight-invoice-audit): Full offline carrier invoice & rate-card reconciliation engine for 3PLs and AP teams (accessorial/fuel-surcharge rules, min-charge floors, Excel-safe review.csv, AP dispute packet).
+- [Inventory Reorder Plan Pro ($29 USD)](https://autosparklabs.gumroad.com/l/inventory-reorder-plan): Full offline multi-SKU replenishment & draft PO planner (sales-history velocity rollups, MOQ bumps, case-pack rounding, supplier-grouped plan.md).
 
 ## Open-Source Research
 - [ClearLane (ADL)](https://github.com/asparklabs-dot/clearlane-adl): Safety certification exam, PolicyKernelV3, and onchain ADLLicenseGate on Circle Arc Testnet.
