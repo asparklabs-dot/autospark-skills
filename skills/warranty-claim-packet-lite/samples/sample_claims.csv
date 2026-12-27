@@ -1,0 +1,5 @@
+claim_id,manufacturer,product_class,contractor_ref,install_date,claim_type,status,amount_claimed,docs_held
+W-1001,Acme,HVAC Split,CR-2291,2026-02-11,warranty,draft,1200.00,proof_of_purchase;install_report;serial_registration;photos
+W-1002,Bravo,Plumbing Water Heater,CR-2305,2026-03-02,warranty,submitted,850.00,proof_of_purchase;install_report;serial_registration
+W-1003,Charlie,Electrical Panel,CR-2310,2026-01-20,warranty,draft,400.00,proof_of_purchase;install_report;serial_registration;photos;product_spec
+W-1004,Acme,HVAC Split,CR-2320,not-a-date,warranty,draft,0,proof_of_purchase;install_report;serial_registration;photos
