@@ -1,0 +1,7 @@
+sku,description,on_hand,allocated,daily_usage,lead_time_days,review_interval_days,safety_stock_days,case_pack,moq,unit_cost,supplier,location
+WIDGET-100,Standard widget,40,0,2,7,14,5,12,12,4.50,Supplier A,Aisle 1
+BOLT-200,Metric bolt pack,10,0,3,10,30,6,100,100,0.20,Supplier B,Aisle 2
+SENSOR-300,Temp sensor,5,0,,14,14,7,1,1,12.00,Supplier C,Aisle 3
+DESKLAMP-400,Desk lamp,200,0,0.5,21,30,10,6,6,18.00,Supplier D,Shelf 1
+OLD-500,Legend adapter,80,0,0,30,60,15,1,1,3.00,Supplier E,Shelf 2
+GADGET-600,Compact gadget,60,0,1,14,14,7,12,24,9.99,Supplier F,Aisle 4
