@@ -1,0 +1,7 @@
+id,customer_id,status,amount_due,currency,due_date,attempt_count
+inv_1001,cust_acme,unpaid,4900,usd,2026-11-23,1
+inv_1002,cust_northstar,past_due,12900,cad,2026-11-18,2
+inv_1003,cust_northstar,open,12900,cad,2026-11-05,3
+inv_1004,cust_aurora,unpaid,9900,usd,2026-11-19,1
+inv_1005,cust_paid,paid,4900,usd,2026-11-01,1
+inv_1006,cust_recent,open,2900,usd,2026-11-29,1
