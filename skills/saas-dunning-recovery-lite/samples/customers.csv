@@ -1,0 +1,6 @@
+id,email,name
+cust_acme,billing@acme-demo.example.com,Acme Studio
+cust_northstar,finance@northstar-demo.example.com,Northstar Labs
+cust_aurora,ops@aurora-demo.example.com,Aurora Analytics
+cust_paid,ap@paid-demo.example.com,Paid Co
+cust_recent,founder@recent-demo.example.com,Recent App
